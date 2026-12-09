@@ -1,0 +1,269 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   HENZE design tokens
+   Brand values from the HENZE brand board. HENZE Blue is sampled from
+   the artwork (#1440D5): confirm the official spec before production.
+   ------------------------------------------------------------------ */
+
+@theme {
+  /* Reset Tailwind's palette so only HENZE colours exist as utilities */
+  --color-*: initial;
+
+  /* Brand */
+  --color-snowflake: #f2f0f0;
+  --color-ink: #1a1a1a; /* Coco's Black */
+  --color-blue: #1440d5; /* HENZE Blue (provisional sample) */
+  --color-white: #ffffff;
+
+  /* Support (derived, not on the brand board) */
+  --color-blue-tint: #d0d9f7; /* spade fill; secondary text on blue (5.5:1) */
+  --color-rule: #d9d7d7; /* quiet 1px structure on Snowflake */
+  --color-muted: #666464; /* secondary text on Snowflake (5.2:1) */
+  --color-muted-dark: #9b9999; /* secondary text on Ink (6.1:1) */
+  --color-rule-dark: #3a3939; /* 1px structure on Ink */
+  --color-rule-blue: #4a6be0; /* 1px structure on Blue */
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* Type families */
+  --font-sans: var(--font-neue), ui-sans-serif, system-ui, sans-serif;
+  /* Display slot: points at Neue Regrade until Liebling files are supplied */
+  --font-display: var(--font-liebling, var(--font-neue)), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* Type scale — role: size / leading / tracking */
+  --text-micro: 0.6875rem; /* 11px mono spec labels */
+  --text-micro--line-height: 1.35;
+  --text-micro--letter-spacing: 0.04em;
+  --text-caption: 0.75rem; /* 12px mono metadata */
+  --text-caption--line-height: 1.4;
+  --text-caption--letter-spacing: 0.02em;
+  --text-small: 0.875rem; /* 14px UI labels, nav */
+  --text-small--line-height: 1.4;
+  --text-body: 1.0625rem; /* 17px running text */
+  --text-body--line-height: 1.55;
+  --text-lead: 1.3125rem; /* 21px intro paragraphs */
+  --text-lead--line-height: 1.4;
+  --text-lead--letter-spacing: -0.005em;
+  --text-title: 1.75rem; /* 28px project titles, list items */
+  --text-title--line-height: 1.12;
+  --text-title--letter-spacing: -0.015em;
+  --text-heading: clamp(2.125rem, 1.4rem + 2.4vw, 3.25rem); /* 34–52px */
+  --text-heading--line-height: 1.04;
+  --text-heading--letter-spacing: -0.025em;
+  --text-statement: clamp(2.5rem, 1.2rem + 4.6vw, 5.5rem); /* 40–88px statement and contact bands */
+  --text-statement--line-height: 0.98;
+  --text-statement--letter-spacing: -0.035em;
+  --text-display: clamp(3.5rem, 1.8rem + 6.4vw, 7.5rem); /* 56–120px: the brief asks for oversized type; ceiling from the HENZE style reference */
+  --text-display--line-height: 0.92;
+  --text-display--letter-spacing: -0.04em;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* Spacing — the HENZE scale. Utilities: p-15, gap-22, mt-66 … */
+  --spacing-px: 1px;
+  --spacing-15: 15px;
+  --spacing-22: 22px;
+  --spacing-33: 33px;
+  --spacing-66: 66px;
+  --spacing-96: 96px;
+  --spacing-nav: 66px;
+
+  /* Geometry: square, everywhere */
+  --radius-*: initial;
+  --shadow-*: initial;
+
+  /* Layout */
+  --container-page: 1440px;
+  --container-measure: 38rem; /* ~68ch running text */
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* expo-out: arrivals */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); /* panels, menus */
+  --duration-fast: 140ms; /* colour, underline */
+  --duration-base: 260ms; /* arrows, spade fill */
+  --duration-slow: 600ms; /* image scale, reveals */
+}
+
+:root {
+  --gutter: clamp(20px, 4.6vw, 66px);
+  --grid-gap: 15px;
+}
+@media (min-width: 768px) {
+  :root {
+    --grid-gap: 22px;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Base
+   ------------------------------------------------------------------ */
+
+@layer base {
+  html {
+    background: var(--color-snowflake);
+    color: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--spacing-nav) + 22px);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 500;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-blue);
+    color: var(--color-white);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 3px;
+  }
+  .surface-ink :focus-visible,
+  .surface-blue :focus-visible {
+    outline-color: var(--color-white);
+  }
+  a {
+    text-underline-offset: 0.22em;
+    text-decoration-thickness: 1px;
+  }
+  input,
+  textarea {
+    caret-color: var(--color-blue);
+  }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--color-rule);
+  }
+  /* Scrollbar in the palette */
+  html {
+    scrollbar-color: var(--color-ink) var(--color-snowflake);
+    scrollbar-width: thin;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Utilities that Tailwind does not express cleanly
+   ------------------------------------------------------------------ */
+
+@utility page {
+  width: 100%;
+  max-width: var(--container-page);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+@utility grid-12 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+
+/* Mono spec text: numbers, dates, ratios, file sizes */
+@utility spec {
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  line-height: var(--text-caption--line-height);
+  letter-spacing: var(--text-caption--letter-spacing);
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+@utility spec-micro {
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  line-height: var(--text-micro--line-height);
+  letter-spacing: var(--text-micro--letter-spacing);
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+@utility surface-ink {
+  background: var(--color-ink);
+  color: var(--color-white);
+  --surface-muted: var(--color-muted-dark);
+  --surface-rule: var(--color-rule-dark);
+}
+@utility surface-blue {
+  background: var(--color-blue);
+  color: var(--color-white);
+  --surface-muted: var(--color-blue-tint);
+  --surface-rule: var(--color-rule-blue);
+}
+
+/* Link with a 1px underline that draws in from the left */
+@utility link-draw {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size var(--duration-base) var(--ease-out),
+    color var(--duration-fast) linear;
+  text-decoration: none;
+  &:hover,
+  &:focus-visible,
+  &[aria-current="page"] {
+    background-size: 100% 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Spade loader: one quarter-turn step, then a hold. Mechanical, not spinning. */
+@keyframes spade-step {
+  0%,
+  15% {
+    transform: rotate(0deg);
+  }
+  25%,
+  40% {
+    transform: rotate(90deg);
+  }
+  50%,
+  65% {
+    transform: rotate(180deg);
+  }
+  75%,
+  90% {
+    transform: rotate(270deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T03:00:51+00:00",
+  "title": "Design System: HENZE",
+  "extensions": {
+    "colorMeta": {
+      "snowflake": {
+        "role": "neutral",
+        "displayName": "Snowflake",
+        "canonical": "#f2f0f0",
+        "oklch": "oklch(95.7% 0.002 17.2)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#434242",
+          "#626161",
+          "#838282",
+          "#a6a5a5",
+          "#cac9c9",
+          "#efeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Coco's Black",
+        "canonical": "#1a1a1a",
+        "oklch": "oklch(21.8% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "HENZE Blue",
+        "canonical": "#1440d5",
+        "oklch": "oklch(45.9% 0.230 264.8)",
+        "tonalRamp": [
+          "#020825",
+          "#091e5a",
+          "#163794",
+          "#2452d4",
+          "#4377fc",
+          "#73a1ff",
+          "#a6c8ff",
+          "#daefff"
+        ],
+        "note": "Sampled from the brand board artwork; official spec owed before production."
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "blue-tint": {
+        "role": "neutral",
+        "displayName": "Blue Tint",
+        "canonical": "#d0d9f7",
+        "oklch": "oklch(88.8% 0.042 272.3)",
+        "tonalRamp": [
+          "#090b10",
+          "#21252f",
+          "#3c4152",
+          "#5a6077",
+          "#7a819a",
+          "#9ea4b8",
+          "#c4c9d7",
+          "#eceef7"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Quiet Rule",
+        "canonical": "#d9d7d7",
+        "oklch": "oklch(88.1% 0.002 17.2)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#434242",
+          "#626161",
+          "#838282",
+          "#a6a5a5",
+          "#cac9c9",
+          "#efeeee"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#666464",
+        "oklch": "oklch(50.5% 0.003 17.2)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262525",
+          "#434242",
+          "#626161",
+          "#848282",
+          "#a6a4a4",
+          "#cac9c9",
+          "#efeeee"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Muted Dark",
+        "canonical": "#9b9999",
+        "oklch": "oklch(68.5% 0.002 17.2)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262525",
+          "#434242",
+          "#626161",
+          "#838282",
+          "#a6a4a4",
+          "#cac9c9",
+          "#efeeee"
+        ]
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Rule Dark",
+        "canonical": "#3a3939",
+        "oklch": "oklch(34.6% 0.001 17.2)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#626161",
+          "#838282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#efeeee"
+        ]
+      },
+      "rule-blue": {
+        "role": "neutral",
+        "displayName": "Rule Blue",
+        "canonical": "#4a6be0",
+        "oklch": "oklch(56.7% 0.182 268.2)",
+        "tonalRamp": [
+          "#040920",
+          "#13204f",
+          "#263a83",
+          "#3b57bc",
+          "#597ae3",
+          "#84a1f4",
+          "#b1c8ff",
+          "#e0eeff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "One oversized statement per page (hero title).",
+        "slot": "--font-display resolves to Liebling when supplied; falls back to Neue Regrade (Liebling files not on hand)."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "Large line in the full-width Blue or Black band (text-statement)."
+      },
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Section headings beside the rail; mobile menu links."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Sub-heads inside a section; featured project titles."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Section intros and summaries, max 38rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, left aligned, max 38rem (~68ch)."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Captions, list descriptions, spec-list values."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav links and ActionKey labels, uppercase."
+      },
+      "spec": {
+        "displayName": "Spec",
+        "purpose": "Geist Mono: numbers, dates, ratios, sizes, section indices."
+      },
+      "spec-micro": {
+        "displayName": "Spec Micro",
+        "purpose": "Geist Mono: placeholder labels, figure notes, swatch metadata."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Expo-out for arrivals: arrows, spade fill and turn, image scale."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "purpose": "Panels, menus, the spade-step loader."
+      },
+      {
+        "name": "duration-fast",
+        "value": "140ms",
+        "purpose": "Colour and underline changes."
+      },
+      {
+        "name": "duration-base",
+        "value": "260ms",
+        "purpose": "Arrow advance, spade fill and quarter turn."
+      },
+      {
+        "name": "duration-slow",
+        "value": "600ms",
+        "purpose": "Image scale on hover."
+      },
+      {
+        "name": "spade-step",
+        "value": "2.4s ease-in-out infinite; quarter turns with holds",
+        "purpose": "SpadeLoader; motion-safe only."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all animation and transition durations 0.01ms",
+        "purpose": "State remains readable through colour and fill."
+      },
+      {
+        "name": "page-change (site rule, unbuilt)",
+        "value": "opacity 0 → 1, 260ms",
+        "purpose": "Specified for the site build; no slides, no wipes. Not implemented yet."
+      },
+      {
+        "name": "scroll-reveal (site rule, unbuilt)",
+        "value": "once, 12px rise",
+        "purpose": "Specified for the site build: section headings and images only, never body text, never scroll-jacked. Not implemented yet."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "page-max",
+        "value": "1440px"
+      }
+    ],
+    "layout": {
+      "grid": "4 / 8 / 12 columns at <768 / 768–1023 / ≥1024",
+      "gridGap": "15px; 22px from 768px",
+      "gutter": "clamp(20px, 4.6vw, 66px)",
+      "measure": "38rem",
+      "sectionPadding": "66px mobile, 96px from 1024px"
+    },
+    "openItems": [
+      "Official HENZE Blue spec (#1440d5 is a sample)",
+      "Liebling font files for --font-display",
+      "Contact email (CONTACT_EMAIL undefined; footer shows \"Email pending confirmation\")",
+      "Disciplines list",
+      "Social links",
+      "Spade and wordmark traces to check against master artwork"
+    ]
+  },
+  "components": [
+    {
+      "name": "ActionKey — Ink",
+      "kind": "button",
+      "refersTo": "action-key-ink",
+      "description": "Default primary action: label cell plus square arrow cell on a 1px seam; the cell lights Blue on hover/focus.",
+      "html": "<a href=\"#\" class=\"ds-key \"><span class=\"ds-key__label\">View all work</span><span class=\"ds-key__cell\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M2 8h11M9 4l4 4-4 4\"/></svg></span></a>",
+      "css": ".ds-key{display:inline-flex;align-items:stretch;height:52px;border:1px solid var(--color-ink,#1a1a1a);background:var(--color-ink,#1a1a1a);color:#fff;font-family:var(--font-sans,'Neue Regrade',sans-serif);font-weight:500;font-size:14px;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;border-radius:0;cursor:pointer;transition:background-color 140ms linear,color 140ms linear}.ds-key__label{display:flex;align-items:center;padding:0 22px}.ds-key__cell{display:flex;align-items:center;justify-content:center;width:52px;border-left:1px solid rgba(255,255,255,.25);transition:background-color 140ms linear,color 140ms linear}.ds-key__cell svg{transition:transform 260ms cubic-bezier(.16,1,.3,1)}.ds-key:hover .ds-key__cell,.ds-key:focus-visible .ds-key__cell{background:var(--color-blue,#1440d5)}.ds-key:hover svg,.ds-key:focus-visible svg{transform:translateX(3px)}.ds-key:focus-visible{outline:2px solid var(--color-blue,#1440d5);outline-offset:3px}"
+    },
+    {
+      "name": "ActionKey — Blue",
+      "kind": "button",
+      "refersTo": "action-key-blue",
+      "description": "One per view. The arrow cell turns Ink on hover/focus.",
+      "html": "<a href=\"#\" class=\"ds-key ds-key--blue\"><span class=\"ds-key__label\">Start a project</span><span class=\"ds-key__cell\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M2 8h11M9 4l4 4-4 4\"/></svg></span></a>",
+      "css": ".ds-key{display:inline-flex;align-items:stretch;height:52px;border:1px solid var(--color-ink,#1a1a1a);background:var(--color-ink,#1a1a1a);color:#fff;font-family:var(--font-sans,'Neue Regrade',sans-serif);font-weight:500;font-size:14px;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;border-radius:0;cursor:pointer;transition:background-color 140ms linear,color 140ms linear}.ds-key__label{display:flex;align-items:center;padding:0 22px}.ds-key__cell{display:flex;align-items:center;justify-content:center;width:52px;border-left:1px solid rgba(255,255,255,.25);transition:background-color 140ms linear,color 140ms linear}.ds-key__cell svg{transition:transform 260ms cubic-bezier(.16,1,.3,1)}.ds-key:hover .ds-key__cell,.ds-key:focus-visible .ds-key__cell{background:var(--color-blue,#1440d5)}.ds-key:hover svg,.ds-key:focus-visible svg{transform:translateX(3px)}.ds-key:focus-visible{outline:2px solid var(--color-blue,#1440d5);outline-offset:3px}.ds-key--blue{background:var(--color-blue,#1440d5);border-color:var(--color-blue,#1440d5)}.ds-key--blue .ds-key__cell{border-left-color:rgba(255,255,255,.3)}.ds-key--blue:hover .ds-key__cell,.ds-key--blue:focus-visible .ds-key__cell{background:var(--color-ink,#1a1a1a)}"
+    },
+    {
+      "name": "ActionKey — Outline",
+      "kind": "button",
+      "refersTo": "action-key-outline",
+      "description": "Secondary action on light surfaces.",
+      "html": "<a href=\"#\" class=\"ds-key ds-key--outline\"><span class=\"ds-key__label\">Read case study</span><span class=\"ds-key__cell\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M2 8h11M9 4l4 4-4 4\"/></svg></span></a>",
+      "css": ".ds-key{display:inline-flex;align-items:stretch;height:52px;border:1px solid var(--color-ink,#1a1a1a);background:var(--color-ink,#1a1a1a);color:#fff;font-family:var(--font-sans,'Neue Regrade',sans-serif);font-weight:500;font-size:14px;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;border-radius:0;cursor:pointer;transition:background-color 140ms linear,color 140ms linear}.ds-key__label{display:flex;align-items:center;padding:0 22px}.ds-key__cell{display:flex;align-items:center;justify-content:center;width:52px;border-left:1px solid rgba(255,255,255,.25);transition:background-color 140ms linear,color 140ms linear}.ds-key__cell svg{transition:transform 260ms cubic-bezier(.16,1,.3,1)}.ds-key:hover .ds-key__cell,.ds-key:focus-visible .ds-key__cell{background:var(--color-blue,#1440d5)}.ds-key:hover svg,.ds-key:focus-visible svg{transform:translateX(3px)}.ds-key:focus-visible{outline:2px solid var(--color-blue,#1440d5);outline-offset:3px}.ds-key--outline{background:transparent;color:var(--color-ink,#1a1a1a)}.ds-key--outline .ds-key__cell{border-left-color:var(--color-ink,#1a1a1a)}.ds-key--outline:hover .ds-key__cell,.ds-key--outline:focus-visible .ds-key__cell{background:var(--color-blue,#1440d5);color:#fff;border-left-color:var(--color-blue,#1440d5)}"
+    },
+    {
+      "name": "ActionKey — Disabled",
+      "kind": "button",
+      "refersTo": "action-key-disabled",
+      "description": "Quiet Rule border, Muted label, no hover.",
+      "html": "<button class=\"ds-key ds-key--disabled\" disabled><span class=\"ds-key__label\">Unavailable</span><span class=\"ds-key__cell\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M2 8h11M9 4l4 4-4 4\"/></svg></span></button>",
+      "css": ".ds-key{display:inline-flex;align-items:stretch;height:52px;border:1px solid var(--color-ink,#1a1a1a);background:var(--color-ink,#1a1a1a);color:#fff;font-family:var(--font-sans,'Neue Regrade',sans-serif);font-weight:500;font-size:14px;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;border-radius:0;cursor:pointer;transition:background-color 140ms linear,color 140ms linear}.ds-key__label{display:flex;align-items:center;padding:0 22px}.ds-key__cell{display:flex;align-items:center;justify-content:center;width:52px;border-left:1px solid rgba(255,255,255,.25);transition:background-color 140ms linear,color 140ms linear}.ds-key__cell svg{transition:transform 260ms cubic-bezier(.16,1,.3,1)}.ds-key:hover .ds-key__cell,.ds-key:focus-visible .ds-key__cell{background:var(--color-blue,#1440d5)}.ds-key:hover svg,.ds-key:focus-visible svg{transform:translateX(3px)}.ds-key:focus-visible{outline:2px solid var(--color-blue,#1440d5);outline-offset:3px}.ds-key--disabled,.ds-key--disabled:hover{background:transparent;color:var(--color-muted,#666464);border-color:var(--color-rule,#d9d7d7);cursor:not-allowed}.ds-key--disabled .ds-key__cell,.ds-key--disabled:hover .ds-key__cell{background:transparent;border-left-color:var(--color-rule,#d9d7d7)}.ds-key--disabled:hover svg{transform:none}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "66px Snowflake bar, 1px rule; NavSpade hidden at rest, outline on hover/focus, solid when current.",
+      "html": "<header class=\"ds-nav\"><span class=\"ds-nav__logo\"><svg viewBox=\"0 0 200 200\" width=\"28\" height=\"28\"><path d=\"M100 13 L189 102 L148 142 L112.75 134.25 L124 167 L100 191.5 L76 167 L87.25 134.25 L52 142 L11 102 Z\" fill=\"#d0d9f7\" stroke=\"#1440d5\" stroke-width=\"8.25\" stroke-linejoin=\"miter\"/></svg><b>HENZE</b></span><ul class=\"ds-nav__list\"><li><a href=\"#\" class=\"ds-nav__link\" aria-current=\"page\"><svg viewBox=\"0 0 200 200\" width=\"12\" height=\"12\"><path d=\"M100 13 L189 102 L148 142 L112.75 134.25 L124 167 L100 191.5 L76 167 L87.25 134.25 L52 142 L11 102 Z\" stroke=\"currentColor\" stroke-width=\"20\" stroke-linejoin=\"miter\"/></svg>Work</a></li><li><a href=\"#\" class=\"ds-nav__link\"><svg viewBox=\"0 0 200 200\" width=\"12\" height=\"12\"><path d=\"M100 13 L189 102 L148 142 L112.75 134.25 L124 167 L100 191.5 L76 167 L87.25 134.25 L52 142 L11 102 Z\" stroke=\"currentColor\" stroke-width=\"20\" stroke-linejoin=\"miter\"/></svg>About</a></li><li><a href=\"#\" class=\"ds-nav__link\"><svg viewBox=\"0 0 200 200\" width=\"12\" height=\"12\"><path d=\"M100 13 L189 102 L148 142 L112.75 134.25 L124 167 L100 191.5 L76 167 L87.25 134.25 L52 142 L11 102 Z\" stroke=\"currentColor\" stroke-width=\"20\" stroke-linejoin=\"miter\"/></svg>Contact</a></li></ul></header>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;height:66px;padding:0 33px;background:var(--color-snowflake,#f2f0f0);border-bottom:1px solid var(--color-rule,#d9d7d7);color:var(--color-ink,#1a1a1a);font-family:var(--font-sans,'Neue Regrade',sans-serif)}.ds-nav__logo{display:flex;align-items:center;gap:6px;letter-spacing:.12em;font-weight:600}.ds-nav__list{display:flex;gap:22px;list-style:none;margin:0;padding:0}.ds-nav__link{display:flex;align-items:center;gap:7px;padding:6px 0;font-size:14px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:inherit;text-decoration:none;transition:color 140ms linear}.ds-nav__link svg{color:var(--color-blue,#1440d5);opacity:0;fill:transparent;transition:opacity 260ms cubic-bezier(.16,1,.3,1),fill 260ms cubic-bezier(.16,1,.3,1)}.ds-nav__link:hover,.ds-nav__link[aria-current]{color:var(--color-blue,#1440d5)}.ds-nav__link:hover svg,.ds-nav__link:focus-visible svg,.ds-nav__link[aria-current] svg{opacity:1}.ds-nav__link[aria-current] svg{fill:currentColor}.ds-nav__link:focus-visible{outline:2px solid var(--color-blue,#1440d5);outline-offset:3px}"
+    },
+    {
+      "name": "SectionLabel",
+      "kind": "custom",
+      "description": "Section identifier on the top rule: solid spade plus S.xx index, section name beneath in the desktop rail. Spade is Blue on Snowflake/White, White on Blue and Ink.",
+      "html": "<div class=\"ds-sec\"><span class=\"ds-sec__id\"><svg viewBox=\"0 0 200 200\" width=\"12\" height=\"12\"><path d=\"M100 13 L189 102 L148 142 L112.75 134.25 L124 167 L100 191.5 L76 167 L87.25 134.25 L52 142 L11 102 Z\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"8.25\"/></svg>S.04</span><span class=\"ds-sec__name\">Layout</span></div>",
+      "css": ".ds-sec{display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--color-ink,#1a1a1a);padding-top:22px;font-family:var(--font-mono,'Geist Mono',monospace);font-size:12px;line-height:1.4;letter-spacing:.02em;text-transform:uppercase;font-variant-numeric:tabular-nums;color:var(--color-ink,#1a1a1a)}.ds-sec__id{display:flex;align-items:center;gap:8px}.ds-sec__id svg{color:var(--color-blue,#1440d5)}.ds-sec__name{color:var(--color-muted,#666464)}"
+    },
+    {
+      "name": "Project catalogue entry",
+      "kind": "card",
+      "description": "No box: ratio-locked image, then a 1px Ink spec line with number, title, year, discipline. Hover scales the image and turns the title Blue.",
+      "html": "<a href=\"#\" class=\"ds-proj\"><div class=\"ds-proj__img\"></div><div class=\"ds-proj__line\"><span class=\"ds-proj__spec\">P—001</span><h3 class=\"ds-proj__title\">Project One</h3><span class=\"ds-proj__spec\">2026</span><span></span><p class=\"ds-proj__disc\">Discipline</p></div></a>",
+      "css": ".ds-proj{display:block;max-width:420px;color:var(--color-ink,#1a1a1a);text-decoration:none;font-family:var(--font-sans,'Neue Regrade',sans-serif)}.ds-proj__img{aspect-ratio:4/5;background:#fff;transition:transform 600ms cubic-bezier(.16,1,.3,1)}.ds-proj:hover .ds-proj__img{transform:scale(1.025)}.ds-proj__line{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;column-gap:15px;margin-top:15px;padding-top:11px;border-top:1px solid var(--color-ink,#1a1a1a)}.ds-proj__spec{font-family:var(--font-mono,'Geist Mono',monospace);font-size:12px;letter-spacing:.02em;text-transform:uppercase;color:var(--color-muted,#666464);transition:color 140ms linear}.ds-proj__title{margin:0;font-size:21px;font-weight:500;line-height:1.4;transition:color 140ms linear}.ds-proj:hover .ds-proj__title,.ds-proj:hover .ds-proj__spec:first-child{color:var(--color-blue,#1440d5)}.ds-proj__disc{grid-column:span 2;margin:2px 0 0;font-size:14px;color:var(--color-muted,#666464)}.ds-proj:focus-visible{outline:2px solid var(--color-blue,#1440d5);outline-offset:6px}"
+    },
+    {
+      "name": "Placeholder frame",
+      "kind": "custom",
+      "refersTo": "placeholder-frame",
+      "description": "Labelled White field with registration marks, stating its ratio and target size until real imagery exists.",
+      "html": "<div class=\"ds-ph\" role=\"img\" aria-label=\"Placeholder image, ratio 16:9\"><i class=\"tl\"></i><i class=\"tr\"></i><i class=\"bl\"></i><i class=\"br\"></i><span class=\"ds-ph__t\">Placeholder</span><span class=\"ds-ph__r\">16:9</span><span class=\"ds-ph__b\"><span>Project image</span><span>2400 × 1350 px</span></span></div>",
+      "css": ".ds-ph{position:relative;aspect-ratio:16/9;max-width:480px;background:#fff;color:var(--color-muted,#666464);font-family:var(--font-mono,'Geist Mono',monospace);font-size:11px;letter-spacing:.04em;text-transform:uppercase}.ds-ph i{position:absolute;width:9px;height:9px;border:0 solid currentColor}.ds-ph .tl{top:6px;left:6px;border-top-width:1px;border-left-width:1px}.ds-ph .tr{top:6px;right:6px;border-top-width:1px;border-right-width:1px}.ds-ph .bl{bottom:6px;left:6px;border-bottom-width:1px;border-left-width:1px}.ds-ph .br{bottom:6px;right:6px;border-bottom-width:1px;border-right-width:1px}.ds-ph__t{position:absolute;top:15px;left:15px}.ds-ph__r{position:absolute;top:15px;right:15px}.ds-ph__b{position:absolute;left:15px;right:15px;bottom:15px;display:flex;justify-content:space-between}.ds-ph::after{content:'';position:absolute;left:50%;top:50%;width:22px;height:22px;transform:translate(-50%,-50%);background:linear-gradient(var(--color-rule,#d9d7d7),var(--color-rule,#d9d7d7)) center/1px 100% no-repeat,linear-gradient(var(--color-rule,#d9d7d7),var(--color-rule,#d9d7d7)) center/100% 1px no-repeat}"
+    },
+    {
+      "name": "TextLink",
+      "kind": "custom",
+      "description": "Inline link; 1px underline draws in from the left, optional Blue arrow.",
+      "html": "<a href=\"#\" class=\"ds-link\"><span>See all projects</span><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"><path d=\"M2 8h11M9 4l4 4-4 4\"/></svg></a>",
+      "css": ".ds-link{display:inline-flex;align-items:center;gap:.4em;color:var(--color-ink,#1a1a1a);text-decoration:none;font-family:var(--font-sans,'Neue Regrade',sans-serif);font-size:17px}.ds-link span{background:linear-gradient(currentColor,currentColor) 0 100%/0% 1px no-repeat;transition:background-size 260ms cubic-bezier(.16,1,.3,1)}.ds-link:hover span,.ds-link:focus-visible span{background-size:100% 1px}.ds-link svg{color:var(--color-blue,#1440d5);transition:transform 260ms cubic-bezier(.16,1,.3,1)}.ds-link:hover svg{transform:translateX(2px)}.ds-link:focus-visible{outline:2px solid var(--color-blue,#1440d5);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Parts Catalogue",
+    "overview": "HENZE presents its work the way an industrial maker presents hardware: every element is a numbered, specified part placed on one measured 12-column grid. The page is a flat Snowflake sheet ruled with 1px Coco's Black lines; the work is the only rich object on it, set in white image fields. Labels, figures and measurements are counted in Geist Mono; everything people read is Neue Regrade. Teenage Engineering is the binding reference for layout and composition, taken as principle, never copied.\n\nRestraint carries the identity. Corners are square, surfaces are flat, depth comes from scale and space instead of shadow. HENZE Blue is a signal, not a fill: it marks the spade, the current and focused state, and at most one feature band per page. Personality lives in precise details: the spade that steps from outline to solid as state changes, the ActionKey with its seam, the S.xx index on every section rule, placeholders that state their own ratio and target pixel size.\n\nThe system rejects the generic style-guide look of rounded swatch cards and centred headings, and the freelancer-landing-page look of pills, gradients, glass and drop shadows.",
+    "keyCharacteristics": [
+      "One flat Snowflake ground, Coco's Black type and 1px rules, white image fields.",
+      "Blue at roughly 10% of any view: spade, active, focus, one band.",
+      "Square everything: no radius, no shadow, no border thicker than 1px.",
+      "Neue Regrade for reading, Geist Mono only for counted values.",
+      "Spacing in five steps: 15, 22, 33, 66, 96.",
+      "The spade, outline at rest and solid when active, is the state vocabulary."
+    ],
+    "rules": [
+      {
+        "name": "The Signal Rule",
+        "body": "Blue is a signal, not a surface. It marks the spade, the current and focused state, and owns at most one band per page. Two blue ActionKeys in one view is one too many.",
+        "section": "colors"
+      },
+      {
+        "name": "The Surface Pairs Rule",
+        "body": "Each surface brings its own secondary-text and rule colour (`--surface-muted`, `--surface-rule`): Muted and Quiet Rule on Snowflake and White, Muted Dark and Rule Dark on Black, Blue Tint and Rule Blue on Blue. Never carry one surface's grey onto another.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Measures Rule",
+        "body": "Geist Mono appears only where a value is counted or catalogued: P—001, 2026, 16:9, 2400 × 1350, S.04. Words people read are never set in Mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Display Rule",
+        "body": "Display size is for one statement per page. Everything else steps down to Heading or below.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "No shadow, glass, blur or gradient fill on any surface, at rest or in any state. Hover changes colour, fill or position, never elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep blue to about 10% of a view: the spade, the current and focused state, the arrow cell on hover, and at most one Blue band per page.",
+      "Do use only the five spacing steps (15, 22, 33, 66, 96) between elements; reserve 6, 8 and 11px for alignment inside components.",
+      "Do set every counted value (numbers, dates, ratios, sizes, indices) in Spec or Spec micro, uppercase and tabular.",
+      "Do separate with 1px rules in the surface's own rule colour: Ink for section starts and spec lines, Quiet Rule for rows inside a section.",
+      "Do carry state with the spade: hidden or outline at rest, solid when active, so it still reads with reduced motion.",
+      "Do use ActionKey for primary actions and TextLink for inline navigation; one Blue ActionKey per view.",
+      "Do hold every image to a listed ratio inside a Frame, and use a labelled Placeholder stating its ratio and target size until real work exists.",
+      "Do switch from the outline brandmark to the solid submark below 28px; the solid spade works down to 12px as a UI marker.",
+      "Do keep secondary text at AA on its own surface: Muted on Snowflake and White, Muted Dark on Black, Blue Tint on Blue."
+    ],
+    "donts": [
+      "Don't round a corner or add a shadow, glass or blur. The theme has no radius or shadow tokens on purpose.",
+      "Don't use colour gradients. (The 1px underline drawn with a `linear-gradient` in `link-draw` is a solid line, not a gradient.)",
+      "Don't draw a border thicker than 1px; the 2px focus outline is the only heavier line.",
+      "Don't use pills, rounded swatch cards, uniform card grids or centred headings.",
+      "Don't set headlines or paragraphs in Geist Mono, or counted values in Neue Regrade.",
+      "Don't fill a full-width band with Blue more than once per page; beyond that band, Blue fills only small parts (a Blue ActionKey, a panel presenting the reversed logotype).",
+      "Don't stretch, redraw, or rotate the spade at rest, or tile it as a pattern; it repeats only as a state or index marker.",
+      "Don't place the spade on a photograph.",
+      "Don't use the orange board variant or the old HENZE.MOV mark.",
+      "Don't hide essential information behind hover: every project card shows number, title, year and discipline at rest.",
+      "Don't publish a disciplines list, contact email, social links or project imagery that has not been supplied."
+    ]
+  }
+}
